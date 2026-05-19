@@ -15,6 +15,19 @@
 - **検索状態の維持（状態キープ）**
   - テーブル内でステータスを更新しても、かけている検索条件を失わずにシームレスに作業を継続できる導線設計
 
+## ✨ 画面イメージ
+- **出荷進捗管理システム　上位システムCSVファイル**
+
+<img width="1895" height="936" alt="image" src="https://github.com/user-attachments/assets/476799ab-7cc1-4564-9b23-76c20614688f" />
+
+- **出荷進捗管理システム　上位システムCSVファイルインポート**
+<img width="1684" height="881" alt="image" src="https://github.com/user-attachments/assets/9592c8b9-dde2-4430-8787-b3ac06523e9a" />
+
+- **出荷進捗管理システム　一覧表示**
+
+<img width="1856" height="903" alt="image" src="https://github.com/user-attachments/assets/fffd750f-5593-4606-be3a-365e6468f70c" />
+
+  
 ## 🛠️ 使用技術
 - **Backend:** PHP / Laravel
 - **Database:** MySQL
