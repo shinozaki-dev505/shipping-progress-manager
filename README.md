@@ -1,4 +1,4 @@
-# 出荷進捗管理システム (Shipping Progress Manager)
+[PIKKING_fixed.csv](https://github.com/user-attachments/files/28350746/PIKKING_fixed.csv)# 出荷進捗管理システム (Shipping Progress Manager)
 
 上位システムから抽出されたピッキングリスト（CSV）を取り込み、現場での出荷進捗をリアルタイムに一元管理・可視化するためのシステムです。
 
@@ -19,6 +19,9 @@
 - **出荷進捗管理システム　上位システムCSVファイル**
 
 <img width="1895" height="936" alt="image" src="https://github.com/user-attachments/assets/476799ab-7cc1-4564-9b23-76c20614688f" />
+
+例：上位システムの出荷指示ファイルCSV）
+[PIKKING_fixed.zip](https://github.com/user-attachments/files/28350775/PIKKING_fixed.zip)
 
 - **出荷進捗管理システム　上位システムCSVファイルインポート**
 <img width="1684" height="881" alt="image" src="https://github.com/user-attachments/assets/9592c8b9-dde2-4430-8787-b3ac06523e9a" />
